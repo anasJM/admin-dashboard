@@ -35,6 +35,12 @@ body {
 }
 
 .sidebar a {
+    display: flex;
+    gap: 5px;
+    align-items: center;
+}
+
+.sidebar a {
     text-decoration: none;
     color: white;
 }
@@ -45,12 +51,14 @@ body {
 
 /* header */
 
+/* section 1 */
+
 header {
     grid-column: 2 / span 2;
     display: grid;
     grid-template-rows: 50px 100px;
-    gap: 20px;
-    padding: 15px 30px;
+    gap: 0px;
+    padding: 0px 30px;
 }
 
 header .section-1{
@@ -66,18 +74,61 @@ header .section-1 form {
     gap: 15px;
 }
 
-header .section-1 div {
-    display: flex;
-    flex-grow: 1;
+.avatar-1 {
+    background-image: url('images/avatar.jpg');
+    background-size: cover;
+    background-position: 40%;
+    border-radius: 999px;
+    width: 40px;
+    height: 40px;
+    flex-shrink: 0;
 }
 
-header .section-2 {
+header .section-1 div {
     display: flex;
-    justify-content: space-between;
+    gap: 20px;
+    align-items: center;
+    justify-content: end;
+}
+
+/* header section 2 */
+
+header .section-2 {
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    align-items: center;
 }
 
 header .profile {
     display: flex;
+    gap: 15px;
+}
+
+.avatar-2 {
+    background-image: url('images/avatar.jpg');
+    background-size: cover;
+    background-position: 40%;
+    border-radius: 999px;
+    width: 60px;
+    height: 60px;
+    flex-shrink: 0;
+}
+
+header .profile div:last-child {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 8px;
+}
+
+.profile p {
+    margin: 0px;
+}
+
+.actions {
+    display: flex;
+    gap: 10px;
+    justify-content: end;
 }
 
 
@@ -89,9 +140,46 @@ header .profile {
 /* main */
 
 main {
-    background-color: #cccccc;
+    background-color: #ededed;
     display: grid;
-    grid-template-columns: 3fr 1fr;
+    grid-template-columns: 3fr 300px;
+    gap: 30px;
+    padding: 10px 30px;
+}
+
+.projects {
+    display: grid;
+    gap: 20px;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+}
+
+.project-card {
+    display: flex;
+    gap: 5px;
+    flex-direction: column;
+    justify-content: space-between;
+    background-color: white;
+    border-radius: 10px;
+    border-left: orange 5px solid;
+    padding: 20px 20px;
+    height: 150px;
+}
+
+.project-card h4 {
+    margin: 0;
+}
+
+.project-card p {
+    margin: 10px 0px;
+    font-size: 0.9em;
+    color: rgb(80, 80, 80);
+}
+
+.card-actions {
+    display: flex;
+    gap: 10px;
+    justify-content: end;
+    cursor: pointer;
 }
 
 
@@ -101,5 +189,67 @@ main {
 /* left section */
 
 .left-section {
-    background-color: #cccccc;
+    background-color: #ededed;
+    display: grid;
+    grid-template-rows: auto-fit auto-fit;
+}
+
+.announcements {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    gap: 10px;
+    padding: 20px 30px;
+    background-color: white;
+    border-radius: 10px;
+}
+
+.announcements h4{
+    margin: 0;
+    font-size: 1em;
+}
+
+.announcements div:not(:last-child){
+    border-bottom: rgba(0, 0, 0, 0.174) 1px solid;
+    padding-bottom: 10px;
+}
+
+.announcements p{
+    margin: 3px 0px;
+    font-size: 0.9em;
+    color: rgb(80, 80, 80);
+}
+
+.avatar-3 {
+    background-image: url('images/avatar.jpg');
+    background-size: cover;
+    background-position: 40%;
+    border-radius: 999px;
+    width: 50px;
+    height: 50px;
+    flex-shrink: 0;
+}
+
+.trendings {
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+    background-color: white;
+    padding: 30px;
+    border-radius: 10px;
+}
+
+.trendings > div{
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.trendings p {
+    margin: 0;
+    font-size: 0.9em;
+}
+
+.trendings p:last-child {
+    color: rgb(95, 95, 95);
 }
